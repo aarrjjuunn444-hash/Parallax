@@ -1,0 +1,492 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: #000;
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    nav {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
+        padding: 15px 50px;
+        display: flex;
+        justify-content: space-between;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 1000;
+    }
+
+    nav h2 {
+        color: #fff;
+    }
+
+    nav ul {
+        display: flex;
+        align-items: center;
+        list-style: none;
+    }
+
+    nav ul li {
+        margin-left: 20px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+    }
+
+    /* HERO PARALLAX */
+    .hero {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    /* LAYERS */
+    .layer {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .bg {
+        z-index: 1;
+    }
+
+    .text {
+        position: absolute;
+        z-index: 4;
+        top: 40%;
+        width: 100%;
+        text-align: center;
+        color: white;
+        transition: 0.5s;
+        padding-top: 20px;
+    }
+
+    .text h1 {
+        font-size: 70px;
+    }
+
+
+
+
+    /* Sub Nav */
+
+    .smNav {
+        background-color: rgb(10, 10, 10);
+        color: rgb(255, 255, 255);
+        width: 100%;
+        height: 0;
+        position: sticky;
+        top: 0;
+        z-index: 1001;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+
+    }
+
+
+
+
+    /* DROPDOWN CONTAINER */
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+
+    /* BUTTON */
+    .dropbtn {
+        background-color: #010101;
+        color: #fbfafa;
+        padding: 12px 20px;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+
+    }
+
+    .dropbtn:hover {
+        background-color: black;
+        color: rgb(45, 8, 255);
+        padding: 10px 20px;
+        margin-bottom: 2px;
+        border-radius: 20px;
+    }
+
+    /* MENU */
+    .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background: #0a0a0a;
+        min-width: 180px;
+        border-radius: 20px;
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: 0.5s;
+
+
+    }
+
+    /* SHOW ON HOVER */
+    .dropdown:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    /* ITEMS */
+
+    .dropdown-menu a {
+        display: block;
+        color: #fff;
+        padding: 10px;
+        text-decoration: none;
+      
+
+    }
+
+    .dropdown-menu a:hover {
+        background-color: #81C4FF;
+        color: rgb(252, 249, 249);
+        font-size: large;
+    }
+
+
+
+
+
+    /* SECTIONS */
+    section {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: rgb(255, 252, 252);
+        padding: 20px;
+    }
+
+
+    .secabout {
+        background: url("./images/bg2.png") center/cover fixed;
+    }
+
+    #about {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .founders {
+        width: 70%;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin: 20px;
+    }
+
+
+    .pics {
+        width: 30%;
+        border: 2px white solid;
+        border-radius: 10px;
+    }
+
+
+
+
+
+    .sec1 {
+        background: url('./images/img1.png') 
+         center fixed;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+    }
+
+    .heading {
+        margin-top: 4rem;
+    }
+
+    .heading:hover {
+        transform: scale(1.1);
+        transition: 1.5s;
+        background-color: rgb(255, 255, 255);
+        color: black;
+        border: 2px solid black;
+        border-radius: 20px;
+    }
+
+    .heading a {
+        text-decoration: none;
+        color: rgb(248, 248, 248);
+    }
+
+    .heading a:hover {
+        color: rgb(17, 0, 255);
+    }
+
+
+
+
+
+    .sec2 {
+        background: url('./images/img2.png') center/cover fixed;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .sec3 {
+        background: url('./images/img3.png') center/cover fixed;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .sec4 {
+        background: url('./images/img4.png') center/cover fixed;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .sec5 {
+        background: url('./images/img5.png') center/cover fixed;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .sec6 {
+        background: url('./images/bg3.png') center/cover fixed;
+        display: flex;
+        align-items: center;
+
+    }
+
+
+
+
+    .final {
+        width: 70%;
+        padding: 40px;
+    }
+
+
+
+
+
+    /* OVERLAY */
+    .overlay {
+        background: rgb(0, 0, 0, 0.6);
+        padding: 20px 30px;
+        border-radius: 10px;
+        width: 50%;
+    }
+
+
+
+    #about {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 40px;
+        border-radius: 10px;
+        width: 70%;
+
+    }
+
+    .heading {
+        background: rgb(0, 0, 0, 0.6);
+        font-size: small;
+        padding: 5px;
+        margin-bottom: 50px;
+        border-radius: 10px;
+        width: 25%;
+
+    }
+
+    /* ANIMATION */
+    .fade {
+        opacity: 0;
+        transform: translateY(-50px);
+        transition: 1s;
+    }
+
+
+    .fade.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .fade.show.fade {
+        opacity: 1;
+        transform: translateY(50);
+        transition: 1s;
+    }
+
+
+
+
+
+
+    /* MEDIAQUERY */
+
+    @media screen and (max-width:550px) {
+
+
+        /* hero */
+        .text {
+            position: absolute;
+            z-index: 4;
+            top: 40%;
+            width: 100%;
+            text-align: center;
+            color: white;
+            transition: 0.5s;
+            padding-top: 20px;
+        }
+
+        .text h1 {
+            font-size: 40px;
+        }
+
+        /* About */
+
+
+
+        #about {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            width: 95%;
+
+
+            .secabout {
+                background: url("https://png.pngtree.com/thumb_back/fh260/background/20231229/pngtree-a-collection-of-tire-tracks-patterns-and-textures-for-automobile-tires-image_13902049.png") center/cover fixed;
+            }
+
+            #about {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .founders {
+                width: 95%;
+                /* background-color: white; */
+                align-items: center;
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+                margin: 20px;
+            }
+
+
+            .pics {
+                width: 30%;
+                border: 1.5px white solid;
+                border-radius: 10px;
+            }
+        }
+
+        /* smNav */
+
+        .smNav h1 {
+            font-size: large;
+        }
+
+
+
+        /* OVERLAY */
+        .overlay {
+            background: rgb(0, 0, 0, 0.6);
+            padding: 15px 20px;
+            border-radius: 10px;
+            width: 95%;
+        }
+
+
+        .heading {
+            background: rgb(0, 0, 0, 0.6);
+            font-size: x-small;
+            padding: 5px;
+            margin-bottom: 50px;
+            border-radius: 10px;
+            width: 70%;
+
+        }
+
+
+
+
+    }
+
+
+
+
+    @media screen and (max-width:370px) {
+
+
+
+        /* About */
+
+        #about {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 10px;
+            border-radius: 10px;
+            width: 98%;
+            font-size: small;
+        }
+
+
+        .secabout {
+            background: url("https://png.pngtree.com/thumb_back/fh260/background/20231229/pngtree-a-collection-of-tire-tracks-patterns-and-textures-for-automobile-tires-image_13902049.png") center/cover fixed;
+        }
+
+        #about {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+        }
+
+
+
+        .founders {
+            width: 97%;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px;
+        }
+
+
+        .pics {
+            width: 30%;
+            border: 1.5px white solid;
+            border-radius: 10px;
+        }
+    }

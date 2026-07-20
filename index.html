@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Evolution</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <!-- Icon -->
+    <link rel="icon"
+        href="https://i.pinimg.com/564x/93/3a/3e/933a3e205882d37a70a0559fd5aaaf43.jpg"
+        type="image/png">
+
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2></h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#aboutpage">About</a></li>
+            <li><a href="#evolution">Evolution</a></li>
+
+        </ul>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero">
+        <!-- bg -->
+        <img src="./images/bg.png" class="layer bg" id="bg">
+        <!-- Headline -->
+        <div class="text">
+            <h1>COMPUTER EVOLUTION</h1>
+        </div>
+
+    </section>
+
+
+    <!-- Section About -->
+    <section class="secabout" id="aboutpage">
+        <div class="overlay fade" id="about">
+            <h1 style="padding-bottom: 20px;">About Computer Generations</h1>
+            <p style="padding-top: 10px;">Computer generations represent the evolution of technology from vacuum tubes to AI-powered systems. Each generation introduced faster processing, improved reliability, smaller hardware, and greater efficiency, revolutionizing the way people work, communicate, and innovate</p>
+        </div>
+    </section>
+
+
+    <!-- Small Nav -->
+
+    <section class="smNav" id="evolution">
+        <div class="logo">
+            <a href="#">
+                <img style="width: 75px;" src="./images/bg.png" alt="">
+            </a>
+        </div>
+        <h1>COMPUTER EVALUTION</h1>
+        <div class="dropdown">
+            <button class="dropbtn">GENERATIONS</button>
+
+            <div class="dropdown-menu">
+                <li type="none"><a href="#evo01">(1st GEN)</a></li>
+                <li type="none"><a href="#evo02">(2nd GEN)</a></li>
+                <li type="none"><a href="#evo03">(3rd GEN)</a></li>
+                <li type="none"><a href="#evo04">(4th GEN)</a></li>
+                <li type="none"><a href="#evo05">(5th GEN)</a></li>
+        </div>
+    </section>
+
+
+    <!-- Slides -->
+
+    <!-- 1 -->
+
+    <section class="sec1" id="evo01">
+        <div class="heading">
+            <h1>FIRST GENERATION</h1>
+        </div>
+
+        <div class="overlay fade">
+
+            <h1>The Beginning<br>(1940S–1956)</h1>
+            <p> Relied on vacuum tubes for circuitry. These machines (like ENIAC) were massive, consumed immense power, and generated significant heat.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- 2 -->
+    <section class="sec2" id="evo02">
+        <div class="heading">
+            <h1>SECOND GENERATION</h1>
+        </div>
+
+        <div class="overlay fade">
+            <h1>The Downsizing<br>(1956–1963s)</h1>
+            <p> Used transistors instead of vacuum tubes, making them smaller, faster, and more reliable.</p>
+        </div>
+
+    </section>
+
+
+    <!-- 3 -->
+
+    <section class="sec3" id="evo03">
+        <div class="heading">
+            <h1>THIRD GENERATION</h1>
+        </div>
+        <div class="overlay fade">
+            <h1>The Integration Era<br>(1964s–1971s)</h1>
+            <p>Introduced integrated circuits (ICs), where transistors were miniaturized and placed on silicon chips. This allowed for the use of operating systems and multitasking</p>
+        </div>
+
+    </section>
+
+
+    <!-- 4 -->
+
+    <section class="sec4" id="evo04">
+        <div class="heading">
+            <h1>FOURTH GENERATION</h1>
+        </div>
+
+        <div class="overlay fade">
+            <h1>The Personalization Era<br>(1971s–present)</h1>
+            <p>Defined by microprocessors, which put entire computer processing units (CPUs) on a single chip. This led to the rise of personal computers (PCs), laptops, and networking.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- 5 -->
+
+    <section class="sec5" id="evo05">
+        <div class="heading">
+            <h1>FIFTH GENERATION</h1>
+        </div>
+
+        <div class="overlay fade">
+            <h1>The Intelligent Age <br>(Present–Future)</h1>
+            <p>Focuses on artificial intelligence (AI), machine learning, and advanced quantum computing.</p>
+        </div>
+
+    </section>
+
+
+    <!-- 6 -->
+
+    <section style="display: flex;flex-direction: column;" class="sec6" id="final">
+
+        <div class="overlay fade final">
+            <h1>Legacy Continues<br>(Present – Future)</h1>
+            <p>The future of computing lies in Artificial Intelligence, Quantum Computing, cloud infrastructure, and smart automation. These technologies will create faster, more intelligent, and highly connected systems that will transform industries and improve everyday life.</p>
+        </div>
+
+        <div style="cursor: pointer;" class="heading">
+            <h1><a href="#">Back To Home</a></h1>
+        </div>
+    </section>
+
+
+
+    <!-- Javascript -->
+    <script>
+
+        // PARALLAX MOVEMENT
+        window.addEventListener('scroll', function () {
+
+            let value = window.scrollY;
+
+            document.getElementById('bg').style.transform =
+                "translateY(" + value * 0.5 + "px)";
+
+            document.getElementById('car').style.transform =
+                "translateY(" + value * -0.3 + "px)";
+
+            document.getElementById('text').style.transform =
+                "translateY(" + value * 1 + "px)";
+        });
+
+
+        // FADE-IN EFFECT
+        let fades = document.querySelectorAll('.fade');
+
+        window.addEventListener('scroll', () => {
+
+            let trigger = window.innerHeight * 0.8;
+
+            fades.forEach(el => {
+                let top = el.getBoundingClientRect().top;
+
+                if (top < trigger) {
+                    el.classList.add('show');
+                }
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>
